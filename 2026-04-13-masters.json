@@ -1,0 +1,709 @@
+{
+  "picture": {
+    "hidden": false,
+    "url": "",
+    "size": 64,
+    "rotation": 0,
+    "aspectRatio": 1,
+    "borderRadius": 0,
+    "borderColor": "rgba(0, 0, 0, 0)",
+    "borderWidth": 0,
+    "shadowColor": "rgba(0, 0, 0, 0.5)",
+    "shadowWidth": 0
+  },
+  "basics": {
+    "name": "Arturo Vargas Cuevas",
+    "headline": "Embedded Engineer @ Honeywell | B.Sc. Electronics Engineering",
+    "email": "a.vargas_c@outlook.com",
+    "phone": "+52 55 3399 9589",
+    "location": "Mexico City, Mexico",
+    "website": {
+      "url": "",
+      "label": "LinkedIn"
+    },
+    "customFields": []
+  },
+  "summary": {
+    "title": "Summary",
+    "columns": 1,
+    "hidden": false,
+    "content": "<p>Technology enthusiast, curious, passionate, and innovative mindset. Passion for Hardware-Software integration. Fast learner, good at self-management and self-study. Inspiring leader, stand out for problem solving. Loves collaborative teamwork . Strong drive for IoT and Consumer Electronics.</p>"
+  },
+  "sections": {
+    "profiles": {
+      "title": "Profiles",
+      "columns": 1,
+      "hidden": false,
+      "items": [
+        {
+          "id": "jb4b7zfioilntytknwgxaung",
+          "hidden": false,
+          "options": {
+            "showLinkInTitle": false
+          },
+          "icon": "linkedin-logo",
+          "network": "LinkedIn",
+          "username": "https://www.linkedin.com/in/arturovc/",
+          "website": {
+            "url": "https://www.linkedin.com/in/arturovc/",
+            "label": ""
+          }
+        },
+        {
+          "id": "019d890a-5f9d-72e0-aec6-979d4facfa5c",
+          "hidden": false,
+          "options": {
+            "showLinkInTitle": false
+          },
+          "icon": "github-logo",
+          "network": "GitHub",
+          "username": "https://github.com/AVargas-C",
+          "website": {
+            "url": "https://github.com/AVargas-C",
+            "label": ""
+          }
+        }
+      ]
+    },
+    "experience": {
+      "title": "Experience",
+      "columns": 1,
+      "hidden": false,
+      "items": [
+        {
+          "id": "lzgv29dd5qomjt0w61m7rs1y",
+          "hidden": false,
+          "options": {
+            "showLinkInTitle": false
+          },
+          "company": "Honeywell R&D",
+          "position": "",
+          "location": "Hybrid, Mexico City",
+          "period": "",
+          "website": {
+            "url": "",
+            "label": ""
+          },
+          "description": "<p></p>",
+          "roles": [
+            {
+              "id": "019d88cd-4131-75d8-b409-3f0d8418a037",
+              "position": "Embedded Engineer I",
+              "period": "Sept. 2025 - present",
+              "description": ""
+            },
+            {
+              "id": "019d88cd-0e4b-760d-80e3-fc8d1f17d99c",
+              "position": "Embedded Engineer Intern ",
+              "period": "Jan. 2025 - Aug. 2025",
+              "description": "<p><strong>Firmware R&amp;D &amp; Security:</strong> Design low-level components (drivers, schedulers, protocols) for INNCOM IoT devices. Implement security features (Root of Trust, Firmware Authenticity, and Secure Boot).</p><p><strong>Development &amp; Validation:</strong> Troubleshoot using GDB, logic analyzers, post-build scripts, Unit Testing, and CI/CD pipelines.</p><p><strong>Global Teamwork &amp; Agile: </strong>Lead technical R&amp;D discussions within a global SAFe environment, translating complex firmware architectures into actionable strategies for international stakeholders.</p><p><strong>Awards for Innovation &amp; Impact:</strong></p><ul><li><p>Discovered and resolved a critical bootloader bottleneck, reducing firmware update times by 60% and earning a Performance Award for factory cost optimization.</p></li><li><p>First engineer in a decade to submit a Patent-track Invention Disclosure (IDF) for the business unit.</p></li><li><p>Acted as Honeywell Ambassador to bridge industry-academic strategy with Tecnológico de Monterrey.</p></li></ul><p></p>"
+            }
+          ]
+        },
+        {
+          "id": "wi498dkf88czjf0qzts5qrp0",
+          "hidden": false,
+          "options": {
+            "showLinkInTitle": false
+          },
+          "company": "UP Electric Automatización S.A. de C.V",
+          "position": "Freelance",
+          "location": "Hybrid, Mexico City",
+          "period": "Aug. 2024 - Dec. 2024",
+          "website": {
+            "url": "",
+            "label": ""
+          },
+          "description": "<p>Developed a full-stack IIoT platform consisting of a hardware gateway, real-time cloud database, and web dashboard to interface AC transformers power meters and enable consultants to identify and implement cost-reduction strategies.</p>",
+          "roles": []
+        }
+      ]
+    },
+    "education": {
+      "title": "Education",
+      "columns": 1,
+      "hidden": false,
+      "items": [
+        {
+          "id": "cpady6wl7h581k79ars2umpj",
+          "hidden": false,
+          "options": {
+            "showLinkInTitle": false
+          },
+          "school": "B.S. in Electronics Engineering",
+          "degree": "Mexico City, Mexico",
+          "area": "Tecnológico de Monterrey",
+          "grade": "",
+          "location": "",
+          "period": "Feb. 2020 - Jun. 2024",
+          "website": {
+            "url": "",
+            "label": "TEC de Monterrey  Study Program"
+          },
+          "description": "<p>🏆 Outstanding Academic Performance National Award - Mexico's National Center for the Evaluation of Higher Education (CENEVAL) (Jun. 2024).<br>🏆 2nd Place - Faculty Graduation Projects of class 2024<br>🌍 International experience at Universität Ulm.<br>🏁 Founder of the Campus drone racing team.<br></p>"
+        },
+        {
+          "id": "q1m7dwqk658a3d3p3ovrutdw",
+          "hidden": false,
+          "options": {
+            "showLinkInTitle": false
+          },
+          "school": "M.S.c in Communications and Information Technology",
+          "degree": "Ulm, Germany",
+          "area": "Universität Ulm (International Exchange WiSe 2023/24)",
+          "grade": "",
+          "location": "",
+          "period": "Sep. 2023 – Mar. 2024",
+          "website": {
+            "url": "",
+            "label": ""
+          },
+          "description": "<p>Awarded a place in the Advanced Master Placement Program between Tecnológico de Monterrey and Ulm University for the opportunity to enroll in Master’s degree subjects during undergraduate studies.</p>"
+        }
+      ]
+    },
+    "projects": {
+      "title": "Projects",
+      "columns": 1,
+      "hidden": false,
+      "items": [
+        {
+          "id": "019d894f-89ae-7033-9dea-1698983c4c43",
+          "hidden": false,
+          "options": {
+            "showLinkInTitle": false
+          },
+          "name": "Park Sense (Hobby Project)",
+          "period": "Jan. 2026 - present",
+          "website": {
+            "url": "https://github.com/AVargas-C/park_sense",
+            "label": ""
+          },
+          "description": "<p>End-to-end system for parking occupancy: IoT nodes and gateways featuring layered firmware architecture, cybersecurity, CI/CD pipelines and a live dashboard.</p>"
+        },
+        {
+          "id": "019d8963-b552-706f-8a5a-5cbfb005da48",
+          "hidden": false,
+          "options": {
+            "showLinkInTitle": false
+          },
+          "name": "Atari 2600 Tik Tak Toe (Hobby Project)",
+          "period": "Mar. - Aug. 2025",
+          "website": {
+            "url": "https://github.com/AVargas-C/atari_2600_tiktaktoe",
+            "label": ""
+          },
+          "description": "<p>Developed an Assembly (MOS 6507) Tik Tak Toe for my father's Atari 2600.</p>"
+        },
+        {
+          "id": "k55g33zroocaue7sgutzdkrj",
+          "hidden": false,
+          "options": {
+            "showLinkInTitle": false
+          },
+          "name": "IoT Monitoring System (Capstone Project)",
+          "period": "Apr. - Jun. 2024",
+          "website": {
+            "url": "https://github.com/AVargas-C/CapstoneProject-SmartNET",
+            "label": ""
+          },
+          "description": "<p style=\"text-align: justify;\"><strong>🏆</strong>Awarded 2nd Place: Faculty Graduation Projects of class 2024 (Jun. 2024) <br>End-to-end IoT monitoring system for the Azteca Stadium (2026 FIFA World Cup Host). Deployed IoT nodes to capture energy consumption telemetry streaming data through a LTE gateway to a cloud database and real-time web dashboard.</p>"
+        },
+        {
+          "id": "e3vvdh7bkxx41lge8teusw0a",
+          "hidden": false,
+          "options": {
+            "showLinkInTitle": false
+          },
+          "name": "Hyperion CCM Drone Racing Team President (Extracurricular)",
+          "period": " Mar. 2022 - Mar. 2023",
+          "website": {
+            "url": "",
+            "label": ""
+          },
+          "description": "<p>Founded and led a multidisciplinary drone racing team. Acquired the necessary knowledge by self-studying project management, drone components, and drone assembly. <br>🏆Team<strong> won</strong> the Amateur Category at Mexico Drone Nationals (Nov. 2022).</p>"
+        },
+        {
+          "id": "t2b9z2dkjuv606vtrkwrwumm",
+          "hidden": false,
+          "options": {
+            "showLinkInTitle": false
+          },
+          "name": "Embedded ECG Gating System (DSP Course Project)",
+          "period": "Feb. – Mar. 2023",
+          "website": {
+            "url": "https://github.com/AVargas-C/embedded-ecg-gating-system",
+            "label": ""
+          },
+          "description": "<p>Developed a cardiac cycle detection algorithm for Arduino's ADC with outputs triggers.</p>"
+        },
+        {
+          "id": "fpwarucuwopqvttrhgigljm2",
+          "hidden": true,
+          "options": {
+            "showLinkInTitle": true
+          },
+          "name": "Embedded Joystick Control System for Robot Steering",
+          "period": "Nov. – Dic. 2022",
+          "website": {
+            "url": "https://github.com/AVargas-C/TBD",
+            "label": ""
+          },
+          "description": "<p>ATMEGA16 + joystick interface in <strong>C</strong> and <strong>assembly</strong> that converts analog input into motor commands for real-time steering. Programmed low-level ADC, timers, interrupts, and USART to drive VESC motor controllers.</p>"
+        }
+      ]
+    },
+    "skills": {
+      "title": "Hard Skills",
+      "columns": 1,
+      "hidden": false,
+      "items": [
+        {
+          "id": "mr9ychi4io6b0j0m3a6jxi8z",
+          "hidden": false,
+          "icon": "code",
+          "name": "Languages",
+          "proficiency": "",
+          "level": 0,
+          "keywords": [
+            "C",
+            "C++",
+            "Python",
+            "BASH",
+            "JS (Node/React)",
+            "Assembly (AVR/ARM Thumb2/MOS6502)"
+          ]
+        },
+        {
+          "id": "ahd505drh94wds7g4m56omir",
+          "hidden": false,
+          "icon": "binary",
+          "name": "Computer Architectures",
+          "proficiency": "",
+          "level": 0,
+          "keywords": [
+            "ARM Cortex-M (STM32 & Infineon PSoC 4)",
+            "AVR (ATmega16/328P)",
+            "MOS 6502/6507",
+            "8-bit SAP-1"
+          ]
+        },
+        {
+          "id": "c04dclvc9r9zucs82p4nnkpx",
+          "hidden": false,
+          "icon": "plugs",
+          "name": "Communication Protocols",
+          "proficiency": "",
+          "level": 0,
+          "keywords": [
+            "SPI",
+            "I2C",
+            "UART",
+            "RS-485",
+            "Zigbee",
+            "Modbus",
+            "MQTT"
+          ]
+        },
+        {
+          "id": "r9wmp5i5ptfkzvc64d0zgc7h",
+          "hidden": false,
+          "icon": "recycle",
+          "name": "Development",
+          "proficiency": "",
+          "level": 0,
+          "keywords": [
+            "Git",
+            "GitHub",
+            "IAR",
+            "GNU Toolchain (GCC/GDB/Make)",
+            "Agile/SAFe",
+            "CI/CD",
+            "Unit Testing"
+          ]
+        },
+        {
+          "id": "p40f2ce73pncxdnz6dqvccv9",
+          "hidden": true,
+          "icon": "",
+          "name": "Prototyping & Circuit Design",
+          "proficiency": "",
+          "level": 0,
+          "keywords": [
+            "Analog Circuit Design",
+            "Digital Circuit Design",
+            "Oscilloscopes",
+            "PCB Design",
+            "Spectrum & Logic Analyzers"
+          ]
+        },
+        {
+          "id": "saxdb8nfrq0m5bxywgxrh5kb",
+          "hidden": true,
+          "icon": "",
+          "name": "Analog & Digital Communication Systems",
+          "proficiency": "",
+          "level": 0,
+          "keywords": [
+            "UART",
+            "I2C",
+            "SPI",
+            "AM/FM",
+            "QAM",
+            "QPSK",
+            "Modbus RTU",
+            "BLE",
+            "Zigbee",
+            "PM"
+          ]
+        },
+        {
+          "id": "019d8907-de63-7168-b5b0-1c8414ee3bf1",
+          "hidden": false,
+          "icon": "lock",
+          "name": "Embedded Security",
+          "proficiency": "",
+          "level": 0,
+          "keywords": [
+            "Secure Boot",
+            "Root of Trust",
+            "Firmware Authenticity",
+            "Threat Modeling",
+            "Secure Updates"
+          ]
+        },
+        {
+          "id": "019d890c-3e9f-77dc-8093-0d5ae6e18c6d",
+          "hidden": false,
+          "icon": "flask",
+          "name": "Hardware Integration & Debugging",
+          "proficiency": "",
+          "level": 0,
+          "keywords": [
+            "Logic Analyzers",
+            "Oscilloscopes",
+            "JTAG/SWO",
+            "Signal Troubleshooting."
+          ]
+        }
+      ]
+    },
+    "languages": {
+      "title": "Languages",
+      "columns": 3,
+      "hidden": false,
+      "items": [
+        {
+          "id": "st5t99t3398dofu2jqqx1v5y",
+          "hidden": false,
+          "language": "Spanish",
+          "fluency": "Native",
+          "level": 0
+        },
+        {
+          "id": "huccb19tx8nuhtdvz49kut7i",
+          "hidden": false,
+          "language": "English",
+          "fluency": "Advanced (C1)",
+          "level": 0
+        },
+        {
+          "id": "wme1yo50lzwb2a5bdu0qodrq",
+          "hidden": false,
+          "language": "German",
+          "fluency": "Basic (A2)",
+          "level": 0
+        }
+      ]
+    },
+    "interests": {
+      "title": "Interests",
+      "columns": 1,
+      "hidden": true,
+      "items": [
+        {
+          "id": "zbt5q5yhqrfwmh8jt8m65sfq",
+          "hidden": false,
+          "icon": "",
+          "name": "Passions I Follow",
+          "keywords": [
+            "Formula 1",
+            "Formula E",
+            "Formula 1 Academy",
+            "NASCAR",
+            "CES Events",
+            "Consumer electronics product launch events",
+            "Tech channels"
+          ]
+        },
+        {
+          "id": "vw7ojdxa0w15yidvks2nzrch",
+          "hidden": false,
+          "icon": "",
+          "name": "Hobbies",
+          "keywords": [
+            "Cycling",
+            "DIY projects",
+            "Electronics projects",
+            "Gaming"
+          ]
+        }
+      ]
+    },
+    "awards": {
+      "title": "Awards",
+      "columns": 1,
+      "hidden": true,
+      "items": [
+        {
+          "id": "fygjcszu5wnktlpbf73j8ry9",
+          "hidden": false,
+          "title": "Outstanding Academic Performance National Award",
+          "awarder": "Mexico's National Center for the Evaluation of Higher Education (CENEVAL)",
+          "date": "Jun. 2024",
+          "website": {
+            "url": "",
+            "label": ""
+          },
+          "description": ""
+        },
+        {
+          "id": "jz9svqw0po7soh4zygnw1gfc",
+          "hidden": false,
+          "title": "2nd place in the Graduation Projects of my Campus",
+          "awarder": "School of Engineering and Science of Tecnológico de Monterrey",
+          "date": "Jun. 2024",
+          "website": {
+            "url": "",
+            "label": ""
+          },
+          "description": ""
+        },
+        {
+          "id": "fe1rsr6fuaghr5pnw8pnpp8q",
+          "hidden": false,
+          "title": "Scholarship for studies in Germany",
+          "awarder": "Baden-Württemberg-STIPENDIUM",
+          "date": "Sep. 2023",
+          "website": {
+            "url": "",
+            "label": "BWS"
+          },
+          "description": ""
+        },
+        {
+          "id": "nrbjr2ejxoboevzyje9pi5u0",
+          "hidden": true,
+          "title": "Scholarship for TrepCamp Program",
+          "awarder": "Becas Santander",
+          "date": "Mar. 2021",
+          "website": {
+            "url": "",
+            "label": ""
+          },
+          "description": ""
+        }
+      ]
+    },
+    "certifications": {
+      "title": "Certifications",
+      "columns": 1,
+      "hidden": true,
+      "items": [
+        {
+          "id": "v21q3uwu8tswxk9oumi2us58",
+          "hidden": false,
+          "title": "Peer Mentoring Diploma",
+          "issuer": "Tecnológico de Monterrey",
+          "date": "2023",
+          "website": {
+            "url": "",
+            "label": ""
+          },
+          "description": ""
+        },
+        {
+          "id": "eo652e65ytikyh6592zylrs0",
+          "hidden": true,
+          "title": "Entrepreneurship bootcamp for engineering",
+          "issuer": "Tecnológico de Monterrey",
+          "date": "2022",
+          "website": {
+            "url": "",
+            "label": ""
+          },
+          "description": ""
+        },
+        {
+          "id": "e5enalr0cawp90hybdz3zd6i",
+          "hidden": false,
+          "title": "Entrepreneurship Diploma",
+          "issuer": " TrepCamp",
+          "date": "2021",
+          "website": {
+            "url": "",
+            "label": ""
+          },
+          "description": ""
+        },
+        {
+          "id": "nlp3ut2sdpn8hn2wvmp64adi",
+          "hidden": false,
+          "title": "Leadership Diploma",
+          "issuer": "Tecnológico de Monterrey",
+          "date": "2020",
+          "website": {
+            "url": "",
+            "label": ""
+          },
+          "description": ""
+        }
+      ]
+    },
+    "publications": {
+      "title": "Publications",
+      "columns": 1,
+      "hidden": false,
+      "items": []
+    },
+    "volunteer": {
+      "title": "Volunteering",
+      "columns": 1,
+      "hidden": false,
+      "items": [
+        {
+          "id": "kkalum8aetys1vkg0tkry7kq",
+          "hidden": true,
+          "organization": "Workshops at Tecnológico de Monterrey CCM",
+          "location": "",
+          "period": "Mar. 2023 - Mar. 2024",
+          "website": {
+            "url": "",
+            "label": ""
+          },
+          "description": "<ul><li><p>Delivered conferences and workshops on boosting time-management, productivity, and collaboration using digital tools for students and professionals.</p></li><li><p>Engaged diverse audiences at university seminars focusing on digital transformation and personal development.</p></li></ul>"
+        },
+        {
+          "id": "s5dyjpu9k5k5upae8tlid18m",
+          "hidden": false,
+          "options": {
+            "showLinkInTitle": false
+          },
+          "organization": "NASCAR Mexico Series | Technical Inspection Marshall",
+          "location": "Nationwide, Mexico",
+          "period": "Aug. 2022 - Jul. 2023",
+          "website": {
+            "url": "",
+            "label": ""
+          },
+          "description": "<p>Self-studied combustion engine architecture and automotive security systems to qualify for the technical inspection team. Traveled nationwide during race weekends to perform vehicle evaluations and strict regulatory compliance.</p>"
+        },
+        {
+          "id": "p0fxp2q0zhdgtrmo40xdafa2",
+          "hidden": false,
+          "options": {
+            "showLinkInTitle": false
+          },
+          "organization": "Peer Mentor Campus Program",
+          "location": "Mexico City",
+          "period": "2021 - 2023",
+          "website": {
+            "url": "",
+            "label": ""
+          },
+          "description": "<p style=\"text-align: justify;\">Onboarding partner for first-year and international students. Recognized as one of the program’s top performers in establishing support networks, I was invited to deliver training for the next cohort of Peer Mentors.</p>"
+        },
+        {
+          "id": "yheadvli441elxu1c399bfk1",
+          "hidden": true,
+          "organization": "Project on Solidarity & Sustainable City, Water and Life",
+          "location": "Atizapán de Zaragoza, State of Mexico",
+          "period": "Summer 2022",
+          "website": {
+            "url": "",
+            "label": ""
+          },
+          "description": "<p>Developed a filter to reduce heavy metals on Presa Madin Water.</p>"
+        }
+      ]
+    },
+    "references": {
+      "title": "References",
+      "columns": 1,
+      "hidden": false,
+      "items": []
+    }
+  },
+  "customSections": [],
+  "metadata": {
+    "template": "gengar",
+    "layout": {
+      "sidebarWidth": 35,
+      "pages": [
+        {
+          "fullWidth": false,
+          "main": [
+            "summary",
+            "experience",
+            "education",
+            "projects"
+          ],
+          "sidebar": [
+            "profiles",
+            "skills",
+            "awards",
+            "certifications",
+            "publications",
+            "references",
+            "volunteer",
+            "languages",
+            "interests"
+          ]
+        }
+      ]
+    },
+    "css": {
+      "enabled": false,
+      "value": "* {\n\toutline: 1px solid #000;\n\toutline-offset: 4px;\n}"
+    },
+    "page": {
+      "gapX": 4,
+      "gapY": 6,
+      "marginX": 6,
+      "marginY": 6,
+      "format": "letter",
+      "locale": "en-US",
+      "hideIcons": false
+    },
+    "design": {
+      "level": {
+        "icon": "star",
+        "type": "circle"
+      },
+      "colors": {
+        "primary": "rgba(71, 85, 105, 1)",
+        "text": "rgba(0, 0, 0, 1)",
+        "background": "rgba(255, 255, 255, 1)"
+      }
+    },
+    "typography": {
+      "body": {
+        "fontFamily": "Roboto Condensed",
+        "fontWeights": [
+          "400"
+        ],
+        "fontSize": 9.1875,
+        "lineHeight": 1.2
+      },
+      "heading": {
+        "fontFamily": "Roboto Condensed",
+        "fontWeights": [
+          "600"
+        ],
+        "fontSize": 12.1875,
+        "lineHeight": 1.3
+      }
+    },
+    "notes": ""
+  }
+}

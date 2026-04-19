@@ -1,0 +1,28 @@
+% Definition of the class moderncv with some parameters. Font size 11pt, paper size A4, font sans
+\documentclass[10pt, a4paper, sans]{moderncv}
+
+% Includes all the necessary packages from packages.tex
+\input{Settings/packages}
+
+% Defines commands and parameters for modifying the included packages
+\input{Settings/commands}
+
+% Beginning of document
+\begin{document}
+    \pagestyle{empty}
+    
+    %Creates the CV title with Name and photo
+    \myCVtitle{Arturo}{Vargas Cuevas}{Abbildungen/profile.jpg}
+    
+    \input{Content/2_Education}                % Studies
+    \input{Content/3_Work_Experience}        % Work experience
+    \input{Content/4_Internships}               % Internships
+    \input{Content/5_Additional_Qualifications}  % Further qualifications
+    \input{Content/6_Skills_and_Knowledge}             % Skills and interests
+    \input{Content/7_Extracurricular_Activities}                  % Extra information
+    
+    % Signature
+    \sign{Arturo Vargas Cuevas}{Mexico City}{Abbildungen/signature.png}
+
+\end{document}
+
